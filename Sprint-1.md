@@ -9,8 +9,8 @@
 1.7 Write persistence tests.  
 
 ## Links
-[Requirements](https://github.com/McGill-ECSE321-Fall2022/project-group-15/wiki/Requirements-Model)  
-[Use-Case Diagrams and Specifications](https://github.com/McGill-ECSE321-Fall2022/project-group-15/wiki/Use-Case-Diagrams-and-Specifications)  
-[Domain Model](https://github.com/McGill-ECSE321-Fall2022/project-group-15/wiki/Domain-Model)  
-[Project Report](https://github.com/McGill-ECSE321-Fall2022/project-group-15/wiki/Deliverable-1-Report)  
-[Test Documentation](https://github.com/McGill-ECSE321-Fall2022/project-group-15/wiki/Test-Documentation)  
+[Requirements](https://github.com/qiy-chen/Museum-Project-2022/wiki/Requirements-Model)  
+[Use-Case Diagrams and Specifications](https://github.com/qiy-chen/Museum-Project-2022/wiki/Use-Case-Diagrams-and-Specifications)  
+[Domain Model](https://github.com/qiy-chen/Museum-Project-2022/wiki/Domain-Model)  
+[Project Report](https://github.com/qiy-chen/Museum-Project-2022/wiki/Deliverable-1-Report)  
+[Test Documentation](https://github.com/qiy-chen/Museum-Project-2022/wiki/Test-Documentation)  
