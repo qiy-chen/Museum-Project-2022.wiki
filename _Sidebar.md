@@ -3,7 +3,7 @@
 * [Project Report](https://github.com/qiy-chen/Museum-Project-2022/wiki/Deliverable-1-Report)
 * [Requirements](https://github.com/qiy-chen/Museum-Project-2022/wiki/Requirements-Model)
 * [Use-Case Diagrams and Specifications](https://github.com/qiy-chen/Museum-Project-2022/wiki/Use-Case-Diagrams-and-Specifications)
-* [Domain Model](https://github.com/McGill-ECSE321-Fall2022/project-group-15/wiki/Domain-Model)  
+* [Domain Model](https://github.com/qiy-chen/Museum-Project-2022/wiki/Domain-Model)  
 * [Test Documentation](https://github.com/qiy-chen/Museum-Project-2022/wiki/Test-Documentation)  
 # [Sprint 2 🏃](https://github.com/qiy-chen/Museum-Project-2022/wiki/Sprint-2)
 * [Project Report](https://github.com/qiy-chen/Museum-Project-2022/wiki/Deliverable-2-Report)
